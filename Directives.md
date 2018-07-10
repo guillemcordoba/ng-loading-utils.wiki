@@ -7,7 +7,7 @@ Will show the loading spinner if the object does not exist or is a [falsy value]
 
 Input paramameters:
 * **\<object\>**: the object to watch in order to shown the component or not.
-* **empty** (optional): custom template, component or string to be renderer in case the object is an empty collection.
+* **empty** (optional): [custom template, component or string](https://github.com/guillemcordoba/ng-loading-utils/wiki/Directives#error-or-empty-custom-template-component-or-string-parameters) to be renderer in case the object is an empty collection.
 
 Examples:
  
@@ -23,8 +23,8 @@ Will show the loading spinner until the observable emits any value and then show
 
 Input paramameters:
 * **\<observable\>**: the observable to subscribe to in order to shown the component or not.
-* **empty** (optional): custom template, component or string to be renderer in case the observable emits an empty collection.
-* **error** (optional): custom template, component or string to be renderer in case the observable throws an error.
+* **empty** (optional): [custom template, component or string](https://github.com/guillemcordoba/ng-loading-utils/wiki/Directives#error-or-empty-custom-template-component-or-string-parameters) to be renderer in case the observable emits an empty collection.
+* **error** (optional): [custom template, component or string](https://github.com/guillemcordoba/ng-loading-utils/wiki/Directives#error-or-empty-custom-template-component-or-string-parameters) to be renderer in case the observable throws an error.
 
 Examples:
  
