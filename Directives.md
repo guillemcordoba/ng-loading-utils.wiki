@@ -1,6 +1,8 @@
 This directives will show a loading spinner and hide the host component automatically when the given data has not yet been loaded.
 They also can receive custom components in the case of error or empty-collection, if not a default component will be shown.
 
+[Demo](https://stackblitz.com/edit/ng-loading-utils-demo?file=src%2Fapp%2Fapp.component.html)
+
 ## `syncLoading`
 Receives any JS object.
 Will show the loading spinner if the object does not exist or is a [falsy value](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
