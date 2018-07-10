@@ -13,7 +13,7 @@ Examples:
  
 `<div *syncLoading="loadingObject;empty:'The search returned no results'"></div>`
 
-`<div *syncLoading="loadingObject;empty:emptyComponent"></div>` // Assuming errorComponent defined in the .ts file
+`<div *syncLoading="loadingObject;empty:emptyComponent"></div>` (assuming errorComponent defined in the .ts file)
 
 `<div *syncLoading="loadingObject;empty:emptyTemplate"></div><ng-template #emptyTemplate>...</ng-template>`
 
@@ -28,7 +28,7 @@ Input paramameters:
 
 Examples:
  
-`<div *asyncLoading="object$;error:errorComponent"></div>` // Assuming errorComponent defined in the .ts file
+`<div *asyncLoading="object$;error:errorComponent"></div>` (assuming errorComponent defined in the .ts file)
 
 `<div *asyncLoading="collection$;empty:'The search returned an empty collection'"></div>`
 
@@ -36,3 +36,11 @@ Examples:
 
 
 ## `ngrxLoading`
+
+## 'Error' or 'empty': custom template, component or string parameters
+The parameters `error` or `empty` can receive:
+* **Custom template**: reference to a defined `ng-template`
+* **Custom component**: reference to an external component, referenced in the .ts file
+* **`string`**: which will be used as the message for a default template
+
+In case no parameter is specified, a default template will be shown in the 'error' and 'empty' cases.
