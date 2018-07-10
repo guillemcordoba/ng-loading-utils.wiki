@@ -13,6 +13,7 @@ Example:
 
 `this.globalLoading.hide();`
 
+
 * **LoadingComponent**: simple loading spinner component which fills all the available space.
 
 Example:
