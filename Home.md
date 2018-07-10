@@ -1,41 +1,19 @@
-**ng-loading-utils** contains the following:
+**ng-loading-utils** is an Angular library built on Angular 6 and [@angular/material](https://material.angular.io/) containing the following utils:
 
-# Directives
-This directives will show a loading spinner and hide the host component automatically when the given data has not yet been loaded.
-They also can receive custom components in the case of error or empty-collection, if not a default component will be shown.
+* [**Directives**](https://github.com/guillemcordoba/ng-loading-utils/wiki/Directives) that help show and hide components, loading spinners and error and empty templates.
+* **GlobalLoadingService**: used to show and hide a fullscreen overlay for a loading spinner.
 
-## `syncLoading`
-Receives any JS object.
-Will show the loading spinner if the object does not exist or is a [falsy value](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+Example: 
 
-Input paramameters:
-* **\<object\>**: the object to watch in order to shown the component or not.
-* **empty** (optional): custom template, component or string to be renderer in case the object is an empty collection.
+`// Show a fullscreen overlay
+this.globalLoading.show();`
+`// Hides the fullscreen overlay
+this.globalLoading.hide();`
 
-Examples:
- 
-`<div *syncLoading="loadingObject;empty:'The search returned no results'"></div>`
+* **LoadingComponent**: simple loading spinner component which fills all the available space.
 
-`<div *syncLoading="loadingObject;empty:emptyComponent"></div>` // Assuming errorComponent defined in the .ts file
+Example:
 
-`<div *syncLoading="loadingObject;empty:emptyTemplate"></div><ng-template #emptyTemplate>...</ng-template>`
-
-## `asyncLoading`
-Receives an `Observable` from [rxjs](https://www.learnrxjs.io/).
-Will show the loading spinner until the observable emits any value and then show the host component. If the received object is an empty collection, will show the defined empty template. If the observable throws an error, it will show the defined error template.
-
-Input paramameters:
-* **\<observable\>**: the observable to subscribe to in order to shown the component or not.
-* **empty** (optional): custom template, component or string to be renderer in case the observable emits an empty collection.
-* **error** (optional): custom template, component or string to be renderer in case the observable throws an error.
-
-Examples:
- 
-`<div *asyncLoading="object$;error:errorComponent"></div>` // Assuming errorComponent defined in the .ts file
-
-`<div *asyncLoading="collection$;empty:'The search returned an empty collection'"></div>`
-
-`<div *asyncLoading="collection$;empty:emptyTemplate;error:'ERROR'"></div><ng-template #emptyTemplate>...</ng-template>`
-
-
-## `ngrxLoading`
+`<div style="width: 100%; height: 100%;">
+  <loading-component></loading-component>
+</div>`
