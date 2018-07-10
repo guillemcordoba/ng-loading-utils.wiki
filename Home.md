@@ -5,21 +5,21 @@
 
 Example: 
 
-`// Show a fullscreen overlay`
+```
+// Show a fullscreen overlay
+this.globalLoading.show();
 
-`this.globalLoading.show();`
-
-`// Hides the fullscreen overlay`
-
-`this.globalLoading.hide();`
+// Hides the fullscreen overlay
+this.globalLoading.hide();
+```
 
 
 * **LoadingComponent**: simple loading spinner component which fills all the available space.
 
 Example:
 
-`<div style="width: 100%; height: 100%;">`
-
-`  <loading-component></loading-component>`
-
-`</div>`
+```
+<div style="width: 100%; height: 100%;">
+  <loading-component></loading-component>
+</div>
+```
